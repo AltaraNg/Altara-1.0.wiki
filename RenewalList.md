@@ -4,7 +4,7 @@
 * Method: Get
 * Response: {}
 
-# Get Successful Renewal List
+# Get Renewal List By Status
 ***
 * Endpoint: /api/renewal-list/{status}
 * Method: Get
