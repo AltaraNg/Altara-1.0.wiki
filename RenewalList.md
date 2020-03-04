@@ -11,7 +11,6 @@
 * Method: Get
 * Response: {}
 * Example: /api/renewal-list/status/1
-* ``Status = successful, callback, unreachable `` 
 * Payload: `{'branch_id' : 3}`
 
 # Save a RenewalList
@@ -22,14 +21,14 @@
 * Payload: `{
 	"order_id",
 	"feedback"
-	"status"
+	"status_id"
 	"callback_date"
 	"callback_time"
 }`
 * Example: `{
 	"order_id": "0000006",
 	"feedback": "This is spectacular callback 1459 2000000",
-	"status": "callback",
+	"status_id": "1",
 	"callback_date": "5050-05-25",
 	"callback_time": "14:50pm"
 }`
@@ -41,13 +40,13 @@
 * Response: {}
 * Payload: `{
 	"feedback"
-	"status"
+	"status_id"
 	"callback_date"
 	"callback_time"
 }`
 * Example: `{
 	"feedback": "This is spectacular callback 1459 2000000",
-	"status": "callback",
+	"status_id": 1,
 	"callback_date": "5050-05-25",
 	"callback_time": "14:50pm"
 }`
