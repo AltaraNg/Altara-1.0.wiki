@@ -15,7 +15,7 @@
 
 # Save a RenewalList
 ***
-* Endpoint: /api/renewal-list/
+* Endpoint: /api/renewal-list
 * Method: post
 * Response: {}
 * Payload: `{
