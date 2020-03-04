@@ -52,7 +52,7 @@
 	"callback_time": "14:50pm"
 }`
 
-# Get Renewal List
+# Get Renewal List Statuses
 ***
 * Endpoint: /api/renewal-list-status
 * Method: Get
