@@ -7,10 +7,10 @@
 
 # Get Renewal List By Status
 ***
-* Endpoint: /api/renewal-list/{status}
+* Endpoint: /api/renewal-list/status/{status}
 * Method: Get
 * Response: {}
-* Example: /api/renewal-list/successful
+* Example: /api/renewal-list/status/1
 * ``Status = successful, callback, unreachable `` 
 * Payload: `{'branch_id' : 3}`
 
@@ -51,3 +51,15 @@
 	"callback_date": "5050-05-25",
 	"callback_time": "14:50pm"
 }`
+
+# Get Renewal List
+***
+* Endpoint: /api/renewal-list-status
+* Method: Get
+* Response: `
+{
+            "id": 1,
+            "status": "successful",
+            "created_at": "2020-02-27 12:46:28",
+            "updated_at": "2020-02-27 12:46:28"
+        }`
