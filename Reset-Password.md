@@ -1,13 +1,13 @@
 # Send Reset Password Link
 ***
-* Endpoint: /password/reset
+* Endpoint: /api/password/reset
 * Method: post
 * Response: `{"data":[],"message":"Reset Password Email Successfully Sent"}`
 * Payload: `{"email": "fooBar@altaracredit.com"}`
 
 # Reset Password
 ***
-* Endpoint: /password/reset
+* Endpoint: /api/password/reset
 * Method: put
 * Response: `{"data":[],"message":"Password Successfully Reset"}`
 * Payload: `{"token": "27271e7e502ffd8fbe57ae14a1b49da3",
