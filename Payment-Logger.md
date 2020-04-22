@@ -8,7 +8,8 @@
         "current_page": 1,
         "data": [
             {
-                "id": "PR1587464475",
+                "id": 1,
+                "payment_tag": "PM5EA0C807EC",
                 "type": "Downpayment",
                 "method": "Cash",
                 "amount": 5500,
@@ -16,19 +17,19 @@
                 "comment": {
                     "id": 1,
                     "commentable_id": 0,
-                    "commentable_type": "App\\TransactionList",
+                    "commentable_type": "App\\PaymentList",
                     "comment": "Clear comment",
                     "created_at": "2020-04-21 10:20:15",
                     "updated_at": "2020-04-21 10:20:15"
                 }
             }
         ],
-        "first_page_url": "http://localhost:7070/api/transaction?page=1",
+        "first_page_url": "http://localhost:7070/api/payment?page=1",
         "from": 1,
         "last_page": 1,
-        "last_page_url": "http://localhost:7070/api/transaction?page=1",
+        "last_page_url": "http://localhost:7070/api/payment?page=1",
         "next_page_url": null,
-        "path": "http://localhost:7070/api/transaction",
+        "path": "http://localhost:7070/api/payment",
         "per_page": 15,
         "prev_page_url": null,
         "to": 4,
@@ -45,7 +46,8 @@
 * Response: `{
     "status": "success",
     "data": {
-        "id": "PM5EA0AF288C",
+        "id": 1,
+        "payment_tag": "PM5EA0C807EC",
         "type": "Downpayment",
         "method": "Card",
         "amount": 5500,
@@ -53,7 +55,7 @@
         "comment": {
             "id": 1,
             "commentable_id": 0,
-            "commentable_type": "App\\TransactionList",
+            "commentable_type": "App\\PaymentList",
             "comment": "Clear comment",
             "created_at": "2020-04-21 10:20:15",
             "updated_at": "2020-04-21 10:20:15"
@@ -64,19 +66,20 @@
 * Payload: `{
 	"amount": 5500,
 	"customer_id": 8,
-	"transaction_type_id": 1,
-	"transaction_method_id":1,
+	"payment_type_id": 1,
+	"payment_method_id":1,
 	"comment": "Clear comment"
 }`
 
 # Update a logged Payment
 ***
-* Endpoint: /api/payment/{payment_id}
+* Endpoint: /api/payment/{id}
 * Method: put
 * Response: `{
     "status": "success",
     "data": {
-        "id": "PM5EA0AF288C",
+        "id": 1,
+        "payment_tag": "PM5EA0C807EC",
         "type": "Downpayment",
         "method": "Card",
         "amount": 500500,
@@ -84,7 +87,7 @@
         "comment": {
             "id": 1,
             "commentable_id": 0,
-            "commentable_type": "App\\TransactionList",
+            "commentable_type": "App\\PaymentList",
             "comment": "Clear comment",
             "created_at": "2020-04-21 10:20:15",
             "updated_at": "2020-04-21 10:20:15"
@@ -95,8 +98,8 @@
 * Payload: `{
 	"amount": 500500,
 	"customer_id": 8,
-	"transaction_type_id": 1,
-	"transaction_method_id":1,
+	"payment_type_id": 1,
+	"payment_method_id":1,
 	"comment": "Update comment"
 }`
 
@@ -106,8 +109,14 @@
 * Method: Get
 * Response: `
 {
+    "status": "success",
+    "data": [
+        {
             "id": 1,
-            "status": "successful",
-            "created_at": "2020-02-27 12:46:28",
-            "updated_at": "2020-02-27 12:46:28"
-        }`
+            "type": "Downpayment",
+            "created_at": "2020-04-22 22:05:58",
+            "updated_at": "2020-04-22 22:05:58"
+        }
+    ],
+    "message": "Requested action is successfully performed"
+}`
