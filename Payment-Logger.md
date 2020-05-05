@@ -37,7 +37,7 @@
     },
     "message": "Requested action is successfully performed"
 }`
-* query: `{'branch_id' : 3}`(Optional)
+* query: `{'branch' : 3}`(Optional)
 
 # Log a Payment
 ***
@@ -146,7 +146,7 @@
     },
     "message": "Requested action is successfully performed"
 }`
-* query: `{'branch_id' : 3}`(Optional)
+* query: `{'branch' : 3}`(Optional)
 
 
 
