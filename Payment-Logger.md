@@ -11,16 +11,15 @@
                 "id": 1,
                 "payment_number": "PM5EA0C807EC",
                 "type": "Downpayment",
+                "branch": "Challenge",
+                "customer": {},
                 "method": "Cash",
                 "amount": 5500,
                 "date": "2020-04-21 10:21:15",
                 "comment": {
-                    "id": 1,
                     "commentable_id": 0,
                     "commentable_type": "App\\Payment",
-                    "comment": "Clear comment",
-                    "created_at": "2020-04-21 10:20:15",
-                    "updated_at": "2020-04-21 10:20:15"
+                    "comment": "Clear comment"
                 }
             }
         ],
@@ -37,7 +36,7 @@
     },
     "message": "Requested action is successfully performed"
 }`
-* query: `{'branch' : 3}`(Optional)
+* query: `{'branch' : 3, 'method' : 1, "from": "2020-04-01", "to": "2020-04-01", "date": "2020-04-01"}`(Optional)
 
 # Log a Payment
 ***
@@ -49,16 +48,15 @@
         "id": 1,
         "payment_number": "PM5EA0C807EC",
         "type": "Downpayment",
+        "branch": "Challenge",
+        "customer": {},
         "method": "Card",
         "amount": 5500,
         "date": "2020-04-22 20:55:04",
         "comment": {
-            "id": 1,
             "commentable_id": 0,
             "commentable_type": "App\\Payment",
-            "comment": "Clear comment",
-            "created_at": "2020-04-21 10:20:15",
-            "updated_at": "2020-04-21 10:20:15"
+            "comment": "Clear comment"
         }
     },
     "message": "Requested action is successfully performed"
@@ -85,12 +83,9 @@
         "amount": 500500,
         "date": "2020-04-22 20:55:04",
         "comment": {
-            "id": 1,
             "commentable_id": 0,
             "commentable_type": "App\\Payment",
-            "comment": "Clear comment",
-            "created_at": "2020-04-21 10:20:15",
-            "updated_at": "2020-04-21 10:20:15"
+            "comment": "Clear comment"
         }
     },
     "message": "Requested action is successfully performed"
@@ -110,29 +105,31 @@
 * Method: Get
 * Response: `{
     "status": "success",
-    "data": {
+    "data": [{
         "current_page": 1,
-        "data": [
-            {
-                "id": 2,
-                "reconcile_number": "RE5EA2B64B0F",
-                "branch_id": 1,
-                "total": 7303,
-                "cash_at_hand": null,
-                "deposited": null,
-                "date": "2020-04-24 00:00:00",
-                "created_at": "2020-04-24 09:50:03",
-                "updated_at": "2020-04-24 10:35:38",
-                "comment": {
-                    "id": 4,
-                    "commentable_id": 2,
-                    "commentable_type": "App\\PaymentReconcile",
-                    "comment": "Update for Reconcile",
-                    "created_at": "2020-04-24 09:50:03",
-                    "updated_at": "2020-04-24 09:50:03"
-                }
+        "data": {
+        "id": 2,
+        "reconcile_number": "RE5EBAA2A566",
+        "payment_method": "transfer",
+        "branch": "Challenge",
+        "total": 5505,
+        "cash_at_hand": 2055000,
+        "deposited": 355000,
+        "date": "2020-05-12 13:20:37",
+        "comment": {
+            "commentable_id": 2,
+            "commentable_type": "App\\PaymentReconcile",
+            "comment": "Account Balanced"
+        },
+        "finance": {
+            "bank_statement": 150000,
+            "comment": {
+                "commentable_id": 1,
+                "commentable_type": "App\\FinanceReconcile",
+                "comment": "Rejected by finance"
             }
-        ],
+        }
+    }],
         "first_page_url": "http://localhost:7070/api/payment-reconcile?page=1",
         "from": 1,
         "last_page": 1,
@@ -146,59 +143,59 @@
     },
     "message": "Requested action is successfully performed"
 }`
-* query: `{'branch' : 3}`(Optional)
+* query: `{'branch' : 3, 'method' : 1, "from": "2020-04-01", "to": "2020-04-01", "date": "2020-04-01"}`(Optional)
 
 
 
-# Update a Reconciled Payment
+# Reconcile Payment Byshow room
 ***
 * Endpoint: /api/payment-reconcile/{id}
 * Method: put
 * Response: `{
     "status": "success",
     "data": {
-        "id": 1,
-        "reconcile_number": "RE5EA2AE2DA0",
-        "branch_id": 2,
-        "total": 100001665,
-        "cash_at_hand": 200000,
-        "deposited": 35500,
-        "date": "2020-04-24 00:00:00",
-        "created_at": "2020-04-24 09:15:25",
-        "updated_at": "2020-04-24 10:42:21",
+        "id": 4,
+        "reconcile_number": "RE5EBAA3AB0E",
+        "payment_method": "pos",
+        "branch": "Ikoyi",
+        "total": 1505,
+        "cash_at_hand": 2055000,
+        "deposited": 3550,
+        "date": "2020-05-12 13:24:59",
         "comment": {
-            "id": 3,
-            "commentable_id": 1,
+            "commentable_id": 4,
             "commentable_type": "App\\PaymentReconcile",
-            "comment": "Update for Reconcile",
-            "created_at": "2020-04-24 09:40:47",
-            "updated_at": "2020-04-24 09:43:02"
+            "comment": "Showroom comment"
         },
-        "payments": [
-            {
-                "id": 1,
-                "payment_number": "PM5EA2AFCDDB",
-                "type": "Repayments",
-                "method": "direct-debit",
-                "amount": 100000015,
-                "date": "2020-04-24 09:22:21",
-                "comment": {
-                    "id": 1,
-                    "commentable_id": 1,
-                    "commentable_type": "App\\Payment",
-                    "comment": "Check for the update",
-                    "created_at": "2020-04-24 09:22:21",
-                    "updated_at": "2020-04-24 09:22:21"
-                }
-            }
-        ]
+        "finance": null
     },
     "message": "Requested action is successfully performed"
 }`
 * Payload: `{
-	"cash_at_hand": 2000,
-	"deposited": 15500,
+	"cash_at_hand": 2055000,
+	"deposited": 3550,
 	"comment": "Update comment"
+}`
+
+# Reconcile Payment by Finance
+***
+* Endpoint: /api/payment-reconcile/{id}/finance
+* Method: patch
+* Response: `{
+    "status": "success",
+    "data": {
+        "bank_statement": 15500,
+        "comment": {
+            "commentable_id": 3,
+            "commentable_type": "App\\FinanceReconcile",
+            "comment": "Comment by finance"
+        }
+    },
+    "message": "Requested action is successfully performed"
+}`
+* Payload: `{
+	"bank_statement": 15500,
+	"comment": "Comment by finance"
 }`
 
 
