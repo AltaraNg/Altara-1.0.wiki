@@ -111,6 +111,7 @@
         "id": 2,
         "reconcile_number": "RE5EBAA2A566",
         "payment_method": "transfer",
+        "user": "ibeanu hillary Arinze",
         "branch": "Challenge",
         "total": 5505,
         "cash_at_hand": 2055000,
@@ -147,7 +148,7 @@
 
 
 
-# Reconcile Payment Byshow room
+# Reconcile Payment By show room
 ***
 * Endpoint: /api/payment-reconcile/{id}
 * Method: put
@@ -157,6 +158,7 @@
         "id": 4,
         "reconcile_number": "RE5EBAA3AB0E",
         "payment_method": "pos",
+        "user": "ibeanu hillary Arinze",
         "branch": "Ikoyi",
         "total": 1505,
         "cash_at_hand": 2055000,
