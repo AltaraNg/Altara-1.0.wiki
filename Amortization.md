@@ -116,3 +116,133 @@
     },
     "message": "Order retrieved successfully"
 }`
+
+# Get all business types
+***
+* Endpoint: /api/business_type
+* Method: get
+* Response: `{
+    "status": "success",
+    "data": [
+            {
+                "id": 1,
+                "name": "Altara Credit Products",
+                "status": 1,
+                "created_at": "2020-06-23 04:31:04",
+                "updated_at": "2020-06-23 04:31:04"
+            },
+            {
+                "id": 2,
+                "name": "Altara Pay Products",
+                "status": 1,
+                "created_at": "2020-06-23 04:31:04",
+                "updated_at": "2020-06-23 04:31:04"
+            },
+            {
+                "id": 3,
+                "name": "Altara Pay Cash Loan",
+                "status": 1,
+                "created_at": "2020-06-23 04:31:04",
+                "updated_at": "2020-06-23 04:31:04"
+            },
+            {
+                "id": 4,
+                "name": "Altara Credit Cash Loan",
+                "status": 1,
+                "created_at": "2020-06-23 04:31:04",
+                "updated_at": "2020-06-23 04:31:04"
+            }
+        ],
+    "message": "Order retrieved successfully"
+}`
+
+# Get all down payment rates
+***
+* Endpoint: /api/down_payment_rate
+* Method: get
+* Response: `{
+    "status": "success",
+    "data": [
+            {
+                "id": 1,
+                "name": "zero",
+                "percent": 0,
+                "status": 1,
+                "created_at": "2020-06-23 04:31:04",
+                "updated_at": "2020-06-23 04:31:04"
+            },
+            {
+                "id": 2,
+                "name": "twenty",
+                "percent": 20,
+                "status": 1,
+                "created_at": "2020-06-23 04:31:04",
+                "updated_at": "2020-06-23 04:31:04"
+            },
+            {
+                "id": 3,
+                "name": "forty",
+                "percent": 40,
+                "status": 1,
+                "created_at": "2020-06-23 04:31:04",
+                "updated_at": "2020-06-23 04:31:04"
+            },
+        ],
+    "message": "Order retrieved successfully"
+}`
+
+
+# Get all repayment duration
+***
+* Endpoint: /api/repayment_duration
+* Method: get
+* Response: `{
+    "status": "success",
+    "data": [
+            {
+                "id": 1,
+                "name": "three_months",
+                "value": "90",
+                "status": 1,
+                "created_at": "2020-06-23 04:31:04",
+                "updated_at": "2020-06-23 04:31:04"
+            },
+            {
+                "id": 2,
+                "name": "six_months",
+                "value": "180",
+                "status": 1,
+                "created_at": "2020-06-23 04:31:04",
+                "updated_at": "2020-06-23 04:31:04"
+            },
+        ],
+    "message": "Order retrieved successfully"
+}`
+
+# Get all repayment cycles
+***
+* Endpoint: /api/repayment_cycle
+* Method: get
+* Response: `{
+    "status": "success",
+    "data": [
+            {
+                "id": 1,
+                "name": "bi_monthly",
+                "value": "14",
+                "status": 1,
+                "created_at": "2020-06-23 04:31:04",
+                "updated_at": "2020-06-23 04:31:04"
+            },
+            {
+                "id": 2,
+                "name": "monthly",
+                "value": "28",
+                "status": 1,
+                "created_at": "2020-06-23 04:31:04",
+                "updated_at": "2020-06-23 04:31:04"
+            },
+        ],
+    "message": "Order retrieved successfully"
+}`
+
