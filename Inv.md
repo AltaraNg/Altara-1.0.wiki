@@ -3,7 +3,8 @@
 ***
 * Endpoint: /api/new_order
 * Method: post
-* Response: ```
+* Response:
+`
 {
     "status": "success",
     "data": {
@@ -53,7 +54,7 @@
     },
     "message": "Order Successfully Created"
 }
-```
+`
 ### Response
 ```
     {
