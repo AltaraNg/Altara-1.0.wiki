@@ -5,7 +5,7 @@
 * Method: post
 * Response:
 `
-{
+  {
     "status": "success",
     "data": {
         "order_number": "PM5EF05BC71F",
@@ -53,7 +53,7 @@
         ]
     },
     "message": "Order Successfully Created"
-}
+  }
 `
 ### Response
 ```
