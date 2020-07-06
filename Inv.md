@@ -54,6 +54,7 @@
     "message": "Order Successfully Created"
 }
 ```
+```
 * Payload: `{
 	"customer_id": 2,
         "product_id": "205-0962-FRE-FOU-GA",
@@ -65,3 +66,4 @@
         "down_payment": 15000,
         "custom_date": 23
 }`
+```
