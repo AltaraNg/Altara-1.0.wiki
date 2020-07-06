@@ -4,7 +4,7 @@
 * Endpoint: /api/new_order
 * Method: post
 * Response:
-`
+```
   {
     "status": "success",
     "data": {
@@ -54,8 +54,8 @@
     },
     "message": "Order Successfully Created"
   }
-`
-### Response
+```
+### Payload
 ```
     {
 	"customer_id": 2,
