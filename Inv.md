@@ -55,7 +55,7 @@
 }
 ```
 ```
-Payload: {
+    {
 	"customer_id": 2,
         "product_id": "205-0962-FRE-FOU-GA",
         "repayment_duration_id": 2,
@@ -65,5 +65,5 @@ Payload: {
         "branch_id": 1,
         "down_payment": 15000,
         "custom_date": 23
-}
+    }
 ```
