@@ -54,6 +54,7 @@
     "message": "Order Successfully Created"
 }
 ```
+### Response
 ```
     {
 	"customer_id": 2,
