@@ -55,7 +55,7 @@
 }
 ```
 ```
-* Payload: {
+Payload: {
 	"customer_id": 2,
         "product_id": "205-0962-FRE-FOU-GA",
         "repayment_duration_id": 2,
