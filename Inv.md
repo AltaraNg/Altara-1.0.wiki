@@ -114,3 +114,22 @@
       "message": "Brand updated successfully"
     }
 ```
+
+## UPDATE Brand Categories
+***
+* Endpoint: /api/brand/{brand_id}/categories
+* Method: PATCH
+* Payload:
+```
+  {
+    "categories": [4, 2, 5]
+  }
+```
+* Response:
+```
+    {
+      "status": "success",
+      "data": [],
+      "message": "Brand Categories Updated successfully"
+   }
+```
