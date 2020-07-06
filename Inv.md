@@ -93,7 +93,7 @@
 ## Create a Brand
 ***
 * Endpoint: /api/brand
-* Method: post
+* Method: POST
 * Payload:
 ```
   {
@@ -116,28 +116,27 @@
    }
 ```
 
-## Create a Brand
+## UPDATE Brand
 ***
-* Endpoint: /api/brand
-* Method: post
+* Endpoint: /api/brand/{brand_id}
+* Method: PUT
 * Payload:
 ```
   {
-    "name": "Apple",
-    "is_active": false
+    "name": "Renamed"
   }
 ```
 * Response:
 ```
     {
-       "status": "success",
-       "data": {
-         "name": "Apple",
-         "is_active": false,
-         "updated_at": "2020-07-06 07:29:18",
-         "created_at": "2020-07-06 07:29:18",
-         "id": 18
-       },
-       "message": "Brand Successfully Created"
-   }
+      "status": "success",
+      "data": {
+         "id": 12,
+         "name": "Renamed",
+         "is_active": 1,
+         "created_at": "2020-07-02 11:09:16",
+         "updated_at": "2020-07-06 07:37:06"
+      },
+      "message": "Brand updated successfully"
+    }
 ```
