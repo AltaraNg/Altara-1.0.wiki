@@ -246,3 +246,43 @@
     "message": "Order retrieved successfully"
 }`
 
+## Preview Amortization
+***
+* Endpoint: /amortization/preview
+* Method: POST
+* Payload:
+```
+  {
+    "customer_id": 5,
+    "product_id": "205-0962-FRE-FOU-GA",
+    "repayment_duration_id": 1,
+    "repayment_cycle_id": 3,
+    "business_type_id": 1,
+    "status_id": 1,
+    "branch_id": 2,
+    "down_payment": 10000,
+    "custom_date": 27
+}
+```
+* Response:
+```
+{
+    "status": "success",
+    "data": [
+        {
+            "expected_payment_date": "2020-08-27 17:10:25",
+            "expected_amount": 19666.666666666668
+        },
+        {
+            "expected_payment_date": "2020-09-27 17:10:25",
+            "expected_amount": 19666.666666666668
+        },
+        {
+            "expected_payment_date": "2020-10-27 17:10:25",
+            "expected_amount": 19666.666666666668
+        }
+    ],
+    "message": "Requested action is successfully performed"
+}
+```
+
