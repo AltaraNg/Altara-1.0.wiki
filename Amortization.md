@@ -1,121 +1,131 @@
-# Create an Order
+## Create an Order
 ***
 * Endpoint: /api/new_order
-* Method: post
-* Response: `{
+* Method: POST
+* Payload:
+```
+  {
+    "customer_id": 50,
+    "product_id": 1,
+    "repayment_duration_id": 1,
+    "repayment_cycle_id": 3,
+    "business_type_id": 1,
+    "branch_id": 5,
+    "down_payment": 5000,
+    "custom_date": 31,
+    "repayment": 45000,
+    "product_price": 50000
+}
+```
+* Response:
+```
+{
     "status": "success",
     "data": {
-        "order_number": "PM5EF05BC71F",
-        "product_id": "205-0962-FRE-FOU-GA",
+        "order_number": "AT5F2941C849",
+        "product_id": 1,
         "repayment_duration": "three_months",
         "repayment_cycle": "custom",
         "business_type": "Altara Credit Products",
-        "status": "Approved",
-        "branch": "Ikoyi",
-        "product_price": 69000,
-        "down_payment": 15000,
-        "repayment": 54000,
-        "custom_date": 23,
+        "status": "Pending",
+        "branch": "Challenge",
+        "product_price": 50000,
+        "down_payment": 5000,
+        "repayment": 45000,
+        "custom_date": 31,
         "amortization": [
             {
-                "id": 97,
-                "new_order_id": 30,
-                "expected_payment_date": "2020-07-23",
+                "id": 74,
+                "new_order_id": 9,
+                "expected_payment_date": "2020-08-31",
                 "actual_payment_date": null,
-                "expected_amount": 18000,
+                "expected_amount": 15000,
                 "actual_amount": 0,
-                "created_at": "2020-06-22 07:20:39",
-                "updated_at": "2020-06-22 07:20:39"
+                "created_at": "2020-08-04 11:08:56",
+                "updated_at": "2020-08-04 11:08:56"
             },
             {
-                "id": 98,
-                "new_order_id": 30,
-                "expected_payment_date": "2020-08-23",
+                "id": 75,
+                "new_order_id": 9,
+                "expected_payment_date": "2020-09-30",
                 "actual_payment_date": null,
-                "expected_amount": 18000,
+                "expected_amount": 15000,
                 "actual_amount": 0,
-                "created_at": "2020-06-22 07:20:39",
-                "updated_at": "2020-06-22 07:20:39"
+                "created_at": "2020-08-04 11:08:56",
+                "updated_at": "2020-08-04 11:08:56"
             },
             {
-                "id": 99,
-                "new_order_id": 30,
-                "expected_payment_date": "2020-09-23",
+                "id": 76,
+                "new_order_id": 9,
+                "expected_payment_date": "2020-10-31",
                 "actual_payment_date": null,
-                "expected_amount": 18000,
+                "expected_amount": 15000,
                 "actual_amount": 0,
-                "created_at": "2020-06-22 07:20:39",
-                "updated_at": "2020-06-22 07:20:39"
+                "created_at": "2020-08-04 11:08:56",
+                "updated_at": "2020-08-04 11:08:56"
             }
         ]
     },
     "message": "Order Successfully Created"
-}`
-* Payload: `{
-	"customer_id": 2,
-        "product_id": "205-0962-FRE-FOU-GA",
-        "repayment_duration_id": 2,
-        "repayment_cycle_id": 3,
-        "business_type_id": 1,
-        "status_id": 1,
-        "branch_id": 1,
-        "down_payment": 15000,
-        "custom_date": 23
-}`
+}
+```
 
-# Get an Order
+## Get an Order
 ***
 * Endpoint: /api/new_order/{new_order_id}
-* Method: get
-* Response: `{
+* Method: GET
+* Response:
+```
+{
     "status": "success",
     "data": {
-        "order_number": "PM5EECDF3E8D",
-        "product_id": "205-0962-FRE-FOU-GA",
-        "repayment_duration": "six_months",
+        "order_number": "AT5F2941C849",
+        "product_id": 1,
+        "repayment_duration": "three_months",
         "repayment_cycle": "custom",
         "business_type": "Altara Credit Products",
-        "status": "Approved",
-        "branch": "Ikoyi",
-        "product_price": 69000,
-        "down_payment": 15000,
-        "repayment": 54000,
-        "custom_date": 23,
+        "status": "Pending",
+        "branch": "Challenge",
+        "product_price": 50000,
+        "down_payment": 5000,
+        "repayment": 45000,
+        "custom_date": 31,
         "amortization": [
             {
-                "id": 85,
-                "new_order_id": 28,
-                "expected_payment_date": "2020-07-23",
+                "id": 74,
+                "new_order_id": 9,
+                "expected_payment_date": "2020-08-31",
                 "actual_payment_date": null,
-                "expected_amount": 9000,
+                "expected_amount": 15000,
                 "actual_amount": 0,
-                "created_at": "2020-06-19 15:52:30",
-                "updated_at": "2020-06-19 15:52:30"
+                "created_at": "2020-08-04 11:08:56",
+                "updated_at": "2020-08-04 11:08:56"
             },
             {
-                "id": 86,
-                "new_order_id": 28,
-                "expected_payment_date": "2020-08-23",
+                "id": 75,
+                "new_order_id": 9,
+                "expected_payment_date": "2020-09-30",
                 "actual_payment_date": null,
-                "expected_amount": 9000,
+                "expected_amount": 15000,
                 "actual_amount": 0,
-                "created_at": "2020-06-19 15:52:30",
-                "updated_at": "2020-06-19 15:52:30"
+                "created_at": "2020-08-04 11:08:56",
+                "updated_at": "2020-08-04 11:08:56"
             },
             {
-                "id": 87,
-                "new_order_id": 28,
-                "expected_payment_date": "2020-09-23",
+                "id": 76,
+                "new_order_id": 9,
+                "expected_payment_date": "2020-10-31",
                 "actual_payment_date": null,
-                "expected_amount": 9000,
+                "expected_amount": 15000,
                 "actual_amount": 0,
-                "created_at": "2020-06-19 15:52:30",
-                "updated_at": "2020-06-19 15:52:30"
-            },
+                "created_at": "2020-08-04 11:08:56",
+                "updated_at": "2020-08-04 11:08:56"
+            }
         ]
     },
     "message": "Order retrieved successfully"
-}`
+}
+```
 
 # Get all business types
 ***
@@ -254,14 +264,14 @@
 ```
   {
     "customer_id": 5,
-    "product_id": "205-0962-FRE-FOU-GA",
+    "product_id": 1,
     "repayment_duration_id": 1,
     "repayment_cycle_id": 3,
     "business_type_id": 1,
-    "status_id": 1,
-    "branch_id": 2,
-    "down_payment": 10000,
-    "custom_date": 27
+    "product_price": 10000,
+    "repayment": 8000,
+    "down_payment": 2000,
+    "custom_date": 31
 }
 ```
 * Response:
@@ -270,16 +280,16 @@
     "status": "success",
     "data": [
         {
-            "expected_payment_date": "2020-08-27 17:10:25",
-            "expected_amount": 19666.666666666668
+            "expected_payment_date": "2020-08-31 11:01:58",
+            "expected_amount": 2666.6666666666665
         },
         {
-            "expected_payment_date": "2020-09-27 17:10:25",
-            "expected_amount": 19666.666666666668
+            "expected_payment_date": "2020-09-30 11:01:58",
+            "expected_amount": 2666.6666666666665
         },
         {
-            "expected_payment_date": "2020-10-27 17:10:25",
-            "expected_amount": 19666.666666666668
+            "expected_payment_date": "2020-10-31 11:01:58",
+            "expected_amount": 2666.6666666666665
         }
     ],
     "message": "Requested action is successfully performed"
