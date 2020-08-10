@@ -6,6 +6,12 @@
 * Payload:
 ```
 ```
+* Query:
+```
+
+{
+  "name": "nokia",  
+}
 * Response:
 ```
     {
