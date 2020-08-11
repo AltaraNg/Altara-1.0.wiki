@@ -14,7 +14,9 @@
     "down_payment": 5000,
     "custom_date": 31,
     "repayment": 45000,
-    "product_price": 50000
+    "product_price": 50000,
+    "payment_type_id": 1,
+    "payment_method_id":3
 }
 ```
 * Response:
