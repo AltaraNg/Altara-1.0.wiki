@@ -1,4 +1,4 @@
-# Brands
+# Products
 ## Get all Products
 ***
 * Endpoint: /api/product
