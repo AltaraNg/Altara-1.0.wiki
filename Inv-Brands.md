@@ -3,8 +3,9 @@
 ***
 * Endpoint: /api/brand
 * Method: GET
-* Payload:
+* Query:
 ```
+{name: "nokia"}
 ```
 * Response:
 ```
