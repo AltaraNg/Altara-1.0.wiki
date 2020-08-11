@@ -38,37 +38,6 @@
 }`
 * query: `{'branch' : 3, 'method' : 1, "from": "2020-04-01", "to": "2020-04-01", "date": "2020-04-01"}`(Optional)
 
-# Log a Payment
-***
-* Endpoint: /api/payment
-* Method: post
-* Response: `{
-    "status": "success",
-    "data": {
-        "id": 1,
-        "payment_number": "PM5EA0C807EC",
-        "type": "Downpayment",
-        "branch": "Challenge",
-        "customer": {},
-        "method": "Card",
-        "amount": 5500,
-        "date": "2020-04-22 20:55:04",
-        "comment": {
-            "commentable_id": 0,
-            "commentable_type": "App\\Payment",
-            "comment": "Clear comment"
-        }
-    },
-    "message": "Requested action is successfully performed"
-}`
-* Payload: `{
-	"amount": 5500,
-	"customer_id": 8,
-	"payment_type_id": 1,
-	"payment_method_id":1,
-	"comment": "Clear comment"
-}`
-
 ## Log a Payment
 ***
 * Endpoint: /api/payment
