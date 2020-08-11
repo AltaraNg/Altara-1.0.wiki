@@ -10,8 +10,8 @@
 ```
 
 {
-  "name": "nokia",  
-}
+  "name": "nokia", "brand": "nokia", "category": "phones", "productType": 1  
+} (optional)
 * Response:
 ```
     {
