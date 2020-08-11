@@ -69,6 +69,43 @@
 	"comment": "Clear comment"
 }`
 
+## Log a Payment
+***
+* Endpoint: /api/payment
+* Method: POST
+* Payload:
+```
+  {
+	"model_id": 44,
+	"model": "new_order",
+	"amount": 3500.50,
+	"payment_type_id": 2,
+	"payment_method_id":1,
+	"customer_id": 50
+}
+```
+* Response:
+```
+    {
+    "status": "success",
+    "data": {
+        "id": 15,
+        "payment_number": "PM5F3266067D",
+        "type": "Repayments",
+        "branch": "Dugbe",
+        "customer": {
+            "id": 50,
+            .......
+         },
+        "method": "cash",
+        "amount": 3500.5,
+        "date": "2020-08-11 09:33:58",
+        "comment": null
+    },
+    "message": "Requested action is successfully performed"
+}
+```
+
 # Update a logged Payment
 ***
 * Endpoint: /api/payment/{id}
