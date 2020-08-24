@@ -3,103 +3,68 @@
 ***
 * Endpoint: /api/product_transfer
 * Method: GET
-* Payload:
+* params:
 ```
+toBranch=3&fromBranch=2
 ```
 * Response:
 ```
-    {
+   {
     "status": "success",
     "data": {
         "current_page": 1,
         "data": [
             {
-                "id": 4,
-                "product": {
-                    "id": 3,
-                    "name": "Reanmed",
-                    "brand": "Itel",
-                    "category": "Freezers",
-                    "retail_price": "25000.5",
-                    "img_url": null,
-                    "feature": "Apple98 dsa sssss",
-                    "product_type": "Trssss",
-                    "is_active": 1,
-                    "user": "ibeanu hillary Arinze",
-                    "created_at": "2020-07-15 07:55:41"
-                },
-                "branch": "Gate",
-                "user": "ibeanu hillary Arinze",
-                "created_at": "2020-07-15 07:56:08"
-            },
-            {
-                "id": 3,
-                "product": {
-                    "id": 1,
-                    "name": "Apple98555",
-                    "brand": "Infinix",
-                    "category": "Washing Machines",
-                    "retail_price": "1000",
-                    "img_url": null,
-                    "feature": "Apple98",
-                    "product_type": "Trssss",
-                    "is_active": 1,
-                    "user": "ibeanu hillary Arinze",
-                    "created_at": "2020-07-15 07:10:37"
-                },
-                "branch": "Dugbe",
-                "user": "ibeanu hillary Arinze",
-                "created_at": "2020-07-15 07:31:25"
-            },
-            {
                 "id": 2,
                 "product": {
                     "id": 1,
-                    "name": "Apple98555",
-                    "brand": "Infinix",
-                    "category": "Washing Machines",
-                    "retail_price": "1000",
+                    "name": "2gig Paulappz Laptop Computers",
+                    "brand": "Paulappz",
+                    "category": "Laptop Computers",
+                    "retail_price": "20000",
                     "img_url": null,
-                    "feature": "Apple98",
-                    "product_type": "Trssss",
+                    "feature": "2gig",
+                    "product_type": "Altara Pay",
                     "is_active": 1,
-                    "user": "ibeanu hillary Arinze",
-                    "created_at": "2020-07-15 07:10:37"
+                    "user": "Ojekunle Victor Olutayo",
+                    "created_at": "2020-07-29 09:08:08"
                 },
-                "branch": "Iwo Road",
-                "user": "ibeanu hillary Arinze",
-                "created_at": "2020-07-15 07:27:47"
+                "to": "Ikoyi",
+                "from": "Challenge",
+                "user": "Ojekunle Victor Olutayo",
+                "created_at": "2020-08-24 12:10:36"
             },
             {
                 "id": 1,
                 "product": {
                     "id": 1,
-                    "name": "Apple98555",
-                    "brand": "Infinix",
-                    "category": "Washing Machines",
-                    "retail_price": "1000",
+                    "name": "2gig Paulappz Laptop Computers",
+                    "brand": "Paulappz",
+                    "category": "Laptop Computers",
+                    "retail_price": "20000",
                     "img_url": null,
-                    "feature": "Apple98",
-                    "product_type": "Trssss",
+                    "feature": "2gig",
+                    "product_type": "Altara Pay",
                     "is_active": 1,
-                    "user": "ibeanu hillary Arinze",
-                    "created_at": "2020-07-15 07:10:37"
+                    "user": "Ojekunle Victor Olutayo",
+                    "created_at": "2020-07-29 09:08:08"
                 },
-                "branch": "Challenge",
-                "user": "ibeanu hillary Arinze",
-                "created_at": "2020-07-15 07:25:40"
+                "to": "Bodija",
+                "from": "Challenge",
+                "user": "Ojekunle Victor Olutayo",
+                "created_at": "2020-08-24 12:10:03"
             }
         ],
-        "first_page_url": "http://localhost:7070/api/product_transfer?page=1",
+        "first_page_url": "http://staging.altaracredit.com/api/product_transfer?page=1",
         "from": 1,
         "last_page": 1,
-        "last_page_url": "http://localhost:7070/api/product_transfer?page=1",
+        "last_page_url": "http://staging.altaracredit.com/api/product_transfer?page=1",
         "next_page_url": null,
-        "path": "http://localhost:7070/api/product_transfer",
+        "path": "http://staging.altaracredit.com/api/product_transfer",
         "per_page": 15,
         "prev_page_url": null,
-        "to": 4,
-        "total": 4
+        "to": 2,
+        "total": 2
     },
     "message": "Product Transfers retrieved successfully"
 }
@@ -112,32 +77,33 @@
 * Payload:
 ```
   {
-    "branch_id": 5,
-    "product_id": 3
- }
+    "to_id": 5,
+    "product_id": 1
+  }
 ```
 * Response:
 ```
     {
     "status": "success",
     "data": {
-        "id": 5,
+        "id": 3,
         "product": {
-            "id": 3,
-            "name": "Reanmed",
-            "brand": "Itel",
-            "category": "Freezers",
-            "retail_price": "25000.5",
+            "id": 1,
+            "name": "2gig Paulappz Laptop Computers",
+            "brand": "Paulappz",
+            "category": "Laptop Computers",
+            "retail_price": "20000",
             "img_url": null,
-            "feature": "Apple98 dsa sssss",
-            "product_type": "Trssss",
+            "feature": "2gig",
+            "product_type": "Altara Pay",
             "is_active": 1,
-            "user": "ibeanu hillary Arinze",
-            "created_at": "2020-07-15 07:55:41"
+            "user": "Ojekunle Victor Olutayo",
+            "created_at": "2020-07-29 09:08:08"
         },
-        "branch": "Gate",
-        "user": "ibeanu hillary Arinze",
-        "created_at": "2020-07-17 09:23:20"
+        "to": "Gate",
+        "from": "Challenge",
+        "user": "Ojekunle Victor Olutayo",
+        "created_at": "2020-08-24 12:15:10"
     },
     "message": "Product Transfer Successfully Created"
 }
@@ -150,31 +116,33 @@
 * Payload:
 ```
   {
-    "branch_id": 4
-  }
+    "to_id": 5,
+    "current": true(Optional)
+ }
 ```
 * Response:
 ```
     {
     "status": "success",
     "data": {
-        "id": 2,
+        "id": 3,
         "product": {
             "id": 1,
-            "name": "Apple98555",
-            "brand": "Infinix",
-            "category": "Washing Machines",
-            "retail_price": "1000",
+            "name": "2gig Paulappz Laptop Computers",
+            "brand": "Paulappz",
+            "category": "Laptop Computers",
+            "retail_price": "20000",
             "img_url": null,
-            "feature": "Apple98",
-            "product_type": "Trssss",
+            "feature": "2gig",
+            "product_type": "Altara Pay",
             "is_active": 1,
-            "user": "ibeanu hillary Arinze",
-            "created_at": "2020-07-15 07:10:37"
+            "user": "Ojekunle Victor Olutayo",
+            "created_at": "2020-07-29 09:08:08"
         },
-        "branch": "Gate",
-        "user": "ibeanu hillary Arinze",
-        "created_at": "2020-07-15 07:27:47"
+        "to": "Gate",
+        "from": "Challenge",
+        "user": "Ojekunle Victor Olutayo",
+        "created_at": "2020-08-24 12:15:10"
     },
     "message": "Product Transfer updated successfully"
 }
