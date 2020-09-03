@@ -10,7 +10,7 @@
 ```
 
 {
-  "name": "nokia", "brand": "nokia", "category": "phones", "productType": 1  
+  "name": "nokia", "brand": "nokia", "category": "phones", "productType": 1, "isActive": "true"
 } (optional)
 * Response:
 ```
