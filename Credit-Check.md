@@ -1,6 +1,6 @@
 ## Check Credit Worthiness
 ***
-* Endpoint: /api/credit-check
+* Endpoint: https://altara-test.herokuapp.com/api/credit-check
 * Method: POST
 * Payload:
 ```
