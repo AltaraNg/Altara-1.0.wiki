@@ -5,7 +5,7 @@
 * Method: GET
 * params:
 ```
-toBranch=3&fromBranch=2
+toBranch=3&fromBranch=2&inventoryId=1
 ```
 * Response:
 ```
@@ -18,36 +18,18 @@ toBranch=3&fromBranch=2
                 "id": 2,
                 "product": {
                     "id": 1,
-                    "name": "2gig Paulappz Laptop Computers",
-                    "brand": "Paulappz",
-                    "category": "Laptop Computers",
-                    "retail_price": "20000",
-                    "img_url": null,
-                    "feature": "2gig",
-                    "product_type": "Altara Pay",
-                    "is_active": 1,
-                    "user": "Ojekunle Victor Olutayo",
-                    "created_at": "2020-07-29 09:08:08"
-                },
-                "to": "Ikoyi",
-                "from": "Challenge",
-                "user": "Ojekunle Victor Olutayo",
-                "created_at": "2020-08-24 12:10:36"
-            },
-            {
-                "id": 1,
-                "product": {
-                    "id": 1,
-                    "name": "2gig Paulappz Laptop Computers",
-                    "brand": "Paulappz",
-                    "category": "Laptop Computers",
-                    "retail_price": "20000",
-                    "img_url": null,
-                    "feature": "2gig",
-                    "product_type": "Altara Pay",
-                    "is_active": 1,
-                    "user": "Ojekunle Victor Olutayo",
-                    "created_at": "2020-07-29 09:08:08"
+                    "product_id": 3,
+                    "product_name": "Reanmed",
+                    "receiver_id": 3,
+                    "branch_id": 4,
+                    "supplier_id": 1,
+                    "inventory_sku": "AEEDDDD1",
+                    "price": 15500,
+                    "received_date": "22-01-2020",
+                    "sold_date": "2020-08-03 12:05:59",
+                    "is_active": 0,
+                    "created_at": "2020-07-23 12:45:06",
+                    "updated_at": "2020-10-22 14:24:12"
                 },
                 "to": "Bodija",
                 "from": "Challenge",
@@ -78,7 +60,7 @@ toBranch=3&fromBranch=2
 ```
   {
     "to_id": 5,
-    "product_id": 1
+    "inventory_id": 1
   }
 ```
 * Response:
@@ -88,18 +70,20 @@ toBranch=3&fromBranch=2
     "data": {
         "id": 3,
         "product": {
-            "id": 1,
-            "name": "2gig Paulappz Laptop Computers",
-            "brand": "Paulappz",
-            "category": "Laptop Computers",
-            "retail_price": "20000",
-            "img_url": null,
-            "feature": "2gig",
-            "product_type": "Altara Pay",
-            "is_active": 1,
-            "user": "Ojekunle Victor Olutayo",
-            "created_at": "2020-07-29 09:08:08"
-        },
+               "id": 1,
+               "product_id": 3,
+               "product_name": "Reanmed",
+               "receiver_id": 3,
+               "branch_id": 4,
+               "supplier_id": 1,
+               "inventory_sku": "AEEDDDD1",
+               "price": 15500,
+               "received_date": "22-01-2020",
+               "sold_date": "2020-08-03 12:05:59",
+               "is_active": 0,
+               "created_at": "2020-07-23 12:45:06",
+                    "updated_at": "2020-10-22 14:24:12"
+         },
         "to": "Gate",
         "from": "Challenge",
         "user": "Ojekunle Victor Olutayo",
