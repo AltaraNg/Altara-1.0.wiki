@@ -6,7 +6,7 @@
 ```
   {
     "customer_id": 50,
-    "product_id": 1,
+    "inventory_id": 1,
     "repayment_duration_id": 1,
     "repayment_cycle_id": 3,
     "business_type_id": 1,
