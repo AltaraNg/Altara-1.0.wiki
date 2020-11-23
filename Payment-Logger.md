@@ -50,7 +50,8 @@
 	"amount": 3500.50,
 	"payment_type_id": 2,
 	"payment_method_id":1,
-	"customer_id": 50
+	"customer_id": 50,
+        "bank_id": 7
 }
 ```
 * Response:
@@ -62,6 +63,7 @@
         "payment_number": "PM5F3266067D",
         "type": "Repayments",
         "branch": "Dugbe",
+        "bank": "First Bank of Nigeria",
         "customer": {
             "id": 50,
             .......
