@@ -29,7 +29,12 @@
                 "price": 1000,
                 "received_date": "19-01-2020",
                 "sold_date": "21-05-2020",
-                "is_active": 1,
+                "inventory_status": {
+                    "id": 1,
+                    "status": "Available",
+                    "created_at": null,
+                    "updated_at": null
+                },
                 "created_at": "2020-07-23 12:55:02",
                 "updated_at": "2020-07-23 12:55:02"
             }
