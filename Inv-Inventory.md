@@ -31,10 +31,19 @@
                 "sold_date": "21-05-2020",
                 "inventory_status": {
                     "id": 1,
-                    "status": "Available",
-                    "created_at": null,
-                    "updated_at": null
+                    "status": "Available"
                 },
+        "transfers": [
+           {
+              "id": 3,
+              "inventory_id": 1,
+              "inventory_name": "Reanmed",
+              "to": "Gate",
+              "from": "Dugbe",
+              "user": "ibeanu hillary Arinze",
+              "created_at": "2020-11-20 12:15:13"
+           }
+        ]
                 "created_at": "2020-07-23 12:55:02",
                 "updated_at": "2020-07-23 12:55:02"
             }
