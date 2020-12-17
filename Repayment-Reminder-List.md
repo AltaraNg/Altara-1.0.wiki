@@ -120,3 +120,25 @@
     "message": "Saved Successfully"
 }
 ```
+
+## Log a Collection
+***
+* Endpoint: /api/collection
+* Method: POST
+* Payload:
+```
+      {
+	"visited": 1,
+	"feedback": "Come back",
+	"type": "first_collection",
+	"order_id": 106
+      }
+```
+* Response:
+```
+    {
+    "status": "success",
+    "data": [],
+    "message": "Saved Successfully"
+}
+```
