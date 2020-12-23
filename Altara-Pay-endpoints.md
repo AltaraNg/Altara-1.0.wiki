@@ -74,5 +74,47 @@
 }`
 
 
+# Save Direct Debit Data
+***
+* Endpoint: /api/dd_data
+* Method: POST
+* Payload:
+```
+  {
+    "customer_id": 1,
+    "order_id": "AT5F27F9B15F",
+    "sal_sug_date_1": 1,
+    "sal_sug_date_2": 1,
+    "sal_sug_date_3": 1,
+    "proof_of_salary_bank": "SMS Alert Screenshot",
+    "guarantor_signed": "Yes",
+    "address_visited": "No",
+    "credit_point": "Good",
+    "credit_report": "Fair",
+    "mode": "0"
+  }
+```
+* Response:
+```
+{
+    "status": "success",
+    "data": {
+        "customer_id": 1,
+        "order_id": "AT5F27F9B15F",
+        "sal_sug_date_1": 1,
+        "sal_sug_date_2": 1,
+        "sal_sug_date_3": 1,
+        "proof_of_salary_bank": "SMS Alert Screenshot",
+        "guarantor_signed": "Yes",
+        "address_visited": "No",
+        "credit_point": "Good",
+        "credit_report": "Fair",
+        "mode": "0",
+        "id": 1
+    },
+    "message": "Requested action is successfully performed"
+}
+```
+
 
 
