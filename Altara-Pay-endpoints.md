@@ -5,8 +5,8 @@
 * Response: `{
     "status": "success",
     "data": {
-        "id": 0,
-        "customer_code": "AT5F876353DDCB",
+        "id": 124,
+        "customer_code": "CUS_ue819ya17yrg3sp",
         "updated_at": "2020-12-15T13:38:50.000000Z",
         "created_at": "2020-12-15T13:38:50.000000Z"
     },
@@ -14,7 +14,7 @@
 }`
 * Payload: `{
     "id" : "124",
-    "customer_code" : "AT5F876353DDCB"    
+    "customer_code" : "CUS_ue819ya17yrg3sp"    
 }`
 
 
@@ -28,7 +28,7 @@
     "status": "success",
     "data": {
         "order_id": "AT5F8788DDCB",
-        "auth_code": "A5467284",
+        "auth_code": "AUTH_atr75eavwy",
         "updated_at": "2020-12-15T12:57:54.000000Z",
         "created_at": "2020-12-15T12:57:54.000000Z",
         "id": 0
@@ -37,7 +37,7 @@
 }`
 * Payload: `{
      "order_id" : "AT5F8788DDCB",
-    "auth_code" : "A5467284"  
+    "auth_code" : "AUTH_atr75eavwy"  
 }`
 
 
