@@ -116,5 +116,34 @@
 }
 ```
 
+# Get Paystack Key
+***
+* Endpoint: /api/dd_k
+* Method: GET
+* Payload:
+```
+```
+* Response:
+```
+{
+    "status": "success",
+    "data": [
+        {
+            "id": 1,
+            "name": "public",
+            "key": "pk_test_4b6tyds46yjkncsqerty8iiii"
+        },
+        {
+            "id": 2,
+            "name": "secret",
+            "key": "sk_test_7plkjsqa245fcc678nde46"
+        }
+    ],
+    "message": "Requested action is successfully performed"
+}
+```
+
+
+
 
 
