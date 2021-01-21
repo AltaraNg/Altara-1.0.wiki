@@ -176,3 +176,22 @@ employmentStatus=2&stage=1
     "message": "Contact updated successfully"
 }
 ```
+
+## LOG Feedback
+***
+* Endpoint: /api/contact_notification/{customer_contact_id}
+* Method: POST
+* Payload:
+```
+  {
+    "feedback": "Customer promised to get back"
+ }
+```
+* Response:
+```
+    {
+    "status": "success",
+    "data": [],
+    "message": "Notification saved successfully"
+}
+```
