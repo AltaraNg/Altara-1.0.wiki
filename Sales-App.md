@@ -229,8 +229,6 @@ employmentStatus=2&stage=1
 ***
 * Endpoint: /api/feedback/:id
 * Method: GET
-
-```
 * Response:
 ```
     {
