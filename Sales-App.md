@@ -314,8 +314,6 @@ employmentStatus=2&stage=1
 ***
 * Endpoint: /api/todo/:id
 * Method: GET
-
-```
 * Response:
 ```
     {
