@@ -179,12 +179,17 @@ employmentStatus=2&stage=1
 
 ## LOG Feedback
 ***
-* Endpoint: /api/contact_notification/{customer_contact_id}
+* Endpoint: /api/feedback
 * Method: POST
 * Payload:
 ```
   {
-    "feedback": "Customer promised to get back"
+    "customer_id": 1,
+    "reason_id" : 1,
+    "user_id" : 1,
+    "todo_id" (optional): 1
+
+
  }
 ```
 * Response:
@@ -192,6 +197,222 @@ employmentStatus=2&stage=1
     {
     "status": "success",
     "data": [],
-    "message": "Notification saved successfully"
+    "message": "Feedback successfully created"
+}
+```
+
+## Fetch All Feedbacks
+***
+* Endpoint: /api/feedback
+* Method: GET
+* Filter params:
+```
+  {
+    "customer": 1,
+    "reason" : 1,
+    "user" : 1,
+    
+
+
+ }
+```
+* Response:
+```
+    {
+    "status": "success",
+    "data": [],
+    "message": "Feedbacks retrieved Successfully"
+}
+```
+
+## Fetch One Feedback
+***
+* Endpoint: /api/feedback/:id
+* Method: GET
+
+```
+* Response:
+```
+    {
+    "status": "success",
+    "data": [],
+    "message": "Feedback retrieved Successfully"
+}
+```
+
+## Update A Feedback
+***
+* Endpoint: /api/feedback/:id
+* Method: PUT
+* Payload:
+```
+  {
+    "customer_id": 1,
+    "reason_id" : 1,
+    "user_id" : 1,
+    "todo_id" (optional): 1
+
+
+ }
+
+```
+* Response:
+```
+    {
+    "status": "success",
+    "data": [],
+    "message": "Feedback updated Successfully"
+}
+```
+
+## LOG Todo
+***
+* Endpoint: /api/todo
+* Method: POST
+* Payload:
+```
+  {
+    "todo" : "Call tomiwa",
+    "due_date"(optional): "10-03-2020",
+    "type": "call",
+    "status" : "done",
+    "customer_id": 1,
+    "user_id": 1
+ }
+```
+* Response:
+```
+    {
+    "status": "success",
+    "data": [],
+    "message": "Todo successfully created"
+}
+```
+
+## Fetch All Todos
+***
+* Endpoint: /api/todo
+* Method: GET
+* Filter params:
+```
+  {
+    "user": 1,
+    "customer" : 1,
+    
+    
+
+
+ }
+```
+* Response:
+```
+    {
+    "status": "success",
+    "data": [],
+    "message": "Todos retrieved Successfully"
+}
+```
+
+## Fetch One Todo
+***
+* Endpoint: /api/todo/:id
+* Method: GET
+
+```
+* Response:
+```
+    {
+    "status": "success",
+    "data": [],
+    "message": "Todo retrieved Successfully"
+}
+```
+
+## Update A Todo
+***
+* Endpoint: /api/todo/:id
+* Method: PUT
+* Payload:
+```
+  {
+   "todo" : "Call tomiwa",
+    "due_date"(optional): "10-03-2020",
+    "type": "call",
+    "status" : "done",
+    "customer_id": 1,
+    "user_id": 11
+
+
+ }
+
+```
+* Response:
+```
+    {
+    "status": "success",
+    "data": [],
+    "message": "Feedbacks retrieved Successfully"
+}
+```
+
+## Fetch All Reasons
+***
+* Endpoint: /api/reason
+* Method: GET
+
+```
+* Response:
+```
+   "reasons": [
+        {
+            "id": 1,
+            "reason": "Product Unavailable (We don't sell product type/brand)",
+            "is_active": 1,
+            "created_at": "2021-01-18 20:17:54",
+            "updated_at": "2021-01-18 20:17:54"
+        },
+        {
+            "id": 2,
+            "reason": "Product Out of Stock ",
+            "is_active": 1,
+            "created_at": "2021-01-18 20:17:54",
+            "updated_at": "2021-01-18 20:17:54"
+        },
+        {
+            "id": 3,
+            "reason": "Approval Criteria Disinterest",
+            "is_active": 1,
+            "created_at": "2021-01-18 20:17:54",
+            "updated_at": "2021-01-18 20:17:54"
+        },
+        {
+            "id": 4,
+            "reason": "Process too long",
+            "is_active": 1,
+            "created_at": "2021-01-18 20:17:54",
+            "updated_at": "2021-01-18 20:17:54"
+        },
+        {
+            "id": 5,
+            "reason": "Poor Customer Service",
+            "is_active": 1,
+            "created_at": "2021-01-18 20:17:54",
+            "updated_at": "2021-01-18 20:17:54"
+        },
+        {
+            "id": 6,
+            "reason": "Already Purchased from somwhere else",
+            "is_active": 1,
+            "created_at": "2021-01-18 20:17:54",
+            "updated_at": "2021-01-18 20:17:54"
+        },
+        {
+            "id": 7,
+            "reason": "Not Applicable (Customer Purchased)",
+            "is_active": 1,
+            "created_at": "2021-01-18 20:17:54",
+            "updated_at": "2021-01-18 20:17:54"
+        }
+    ]
 }
 ```
