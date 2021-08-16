@@ -103,6 +103,34 @@
 * Endpoint: https://altara-test.herokuapp.com/api/order/reports/export
 * Method: GET
 * Query:
+<table style="width:100%">
+  <tr>
+    <th>Field</th>
+    <th>Type</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>businessType</td>
+    <td>integer</td>
+    <td>Send the business type category id to filter orders</td>
+  </tr>
+  <tr>
+    <td>sector</td>
+    <td>string</td>
+    <td>send "formal" or "informal" as values to filter orders</td>
+  </tr>
+  <tr>
+    <td>date</td>
+    <td>string</td>
+    <td>Pass date in the format  "2021-01-29" to filter orders by  order_date</td>
+  </tr>
+  <tr>
+    <td>salesCategory</td>
+    <td>integer</td>
+    <td>Pass Sales categories ID filter orders</td>
+  </tr>
+</table>
+
 ```
 {
 "businessType" : "business_type_id",
