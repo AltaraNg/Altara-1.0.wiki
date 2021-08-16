@@ -3,6 +3,34 @@
 * Endpoint: https://altara-test.herokuapp.com/api/order/reports
 * Method: GET
 * Query:
+<table style="width:100%">
+  <tr>
+    <th>Field</th>
+    <th>Type</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>businessType</td>
+    <td>integer</td>
+    <td>Send the business type category id to filter orders</td>
+  </tr>
+  <tr>
+    <td>sector</td>
+    <td>string</td>
+    <td>send "formal" or "informal" as values to filter orders</td>
+  </tr>
+  <tr>
+    <td>date</td>
+    <td>string</td>
+    <td>Pass date in the format  "2021-01-29" to filter orders by  order_date</td>
+  </tr>
+  <tr>
+    <td>salesCategory</td>
+    <td>integer</td>
+    <td>Pass Sales categories ID filter orders</td>
+  </tr>
+</table>
+
 ```
 {
 "businessType" : "business_type_id",
@@ -91,20 +119,3 @@
 "Ikoyi","43,898.30","4","175,593.20","0.005","1","3","10"
 
 ```
-<table style="width:100%">
-  <tr>
-    <th>Firstname</th>
-    <th>Lastname</th>
-    <th>Age</th>
-  </tr>
-  <tr>
-    <td>Jill</td>
-    <td>Smith</td>
-    <td>50</td>
-  </tr>
-  <tr>
-    <td>Eve</td>
-    <td>Jackson</td>
-    <td>94</td>
-  </tr>
-</table>
