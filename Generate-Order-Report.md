@@ -2,9 +2,14 @@
 ***
 * Endpoint: https://altara-test.herokuapp.com/api/order/reports
 * Method: GET
-* Filters:
+* Query:
 ```
-
+{
+"businessType" : "business_type_id",
+"sector" : "formal" or "informal",
+"salesCategory" : "sales_category_id",
+"date" : "2021-01-29",
+}
 ```
 * Response:
 ```
