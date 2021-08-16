@@ -85,6 +85,10 @@
 ```
 * Response:
 ```
+"Showroom","Average Retail Price","Number of Sales","Revenue","% of Total Revenue","Number of AltaraPay Product","Number of AltaraCash Product","% of AltaraPay Sales"
+"Dugbe","13,682,905.85","273","3,735,433,296.00","99.994","1","272","10"
+"Challenge","17,559.36","2","35,118.72","0.001","","2","10"
+"Ikoyi","43,898.30","4","175,593.20","0.005","1","3","10"
 
 ```
 
