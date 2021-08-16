@@ -2,8 +2,9 @@
 ***
 * Endpoint: https://altara-test.herokuapp.com/api/order/reports
 * Method: GET
-* Payload:
+* Filters:
 ```
+
 ```
 * Response:
 ```
