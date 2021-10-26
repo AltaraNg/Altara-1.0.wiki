@@ -4,7 +4,7 @@
 * Method: GET
 * Query:
 ```
-{isCompletedOrder: true, filterOrderByBranch: true, uncontactedRenewalPrompters: true, orderHasAtMostTwoPaymentsLeft: true, rollUp: true or false }
+{isCompletedOrder: true, filterOrderByBranch: true, orderHasAtMostTwoPaymentsLeft: true, rollUp: true or false }
 ```
 * Response:
 ```
