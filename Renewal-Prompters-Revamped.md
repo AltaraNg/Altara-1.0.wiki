@@ -458,7 +458,7 @@
 * Method: GET
 * QUERY
 ```
-{ isCompletedOrder: true,  orderHasTwoPaymentsLeft: ture, filterOrderByBranch:true }
+{ isCompletedOrder: true,  orderHasTwoPaymentsLeft: true, filterOrderByBranch:true }
 ```
 * Response:
 ```
@@ -538,7 +538,7 @@
 * Method: GET
 * QUERY
 ```
-{ isCompletedOrder: true,  orderHasTwoPaymentsLeft: ture, filterOrderByBranch:true }
+{orderHasTwoPaymentsLeft: true, filterOrderByBranch:true }
 ```
 * Response:
 ```
