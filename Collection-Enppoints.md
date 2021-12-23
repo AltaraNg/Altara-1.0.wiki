@@ -3,7 +3,7 @@
 * Endpoint: https://altara-test.herokuapp.com/api/recollection
 * Method: GET
 * Query:
-{recollection: 'credit_bureau||reminder||internal_repossession||external_repossession', 'sector': 'informal|formal', 'businessType': 1, salesCategory: 1}
+{recollection: 'credit_bureau||reminder||internal_repossession||external_repossession||all', 'sector': 'informal|formal', 'businessType': 1, salesCategory: 1}
 * Response
 ```
 {
@@ -1600,6 +1600,51 @@
 {
     "status": "success",
     "data": [],
+    "message": "Collection list has been successfully generated"
+}
+```
+## Create Feedback 
+***
+* Endpoint: https://altara-test.herokuapp.com/api/recollection/feedback
+* Method: POST
+* Body: 
+   {
+    "data": {
+        "item_repossesed": "yes",
+        "date_repossession": "2021-12-13",
+        "no_of_items_taken": "20"
+    },
+    "reason_id": 1,
+    "new_order_id": "2001",
+    "feedback": "he won't pay oooo",
+    "follow_up_date": "2021-12-13"
+}
+* Response
+```
+{
+    "status": "success",
+    "data": {
+    "status": "success",
+    "data": [
+        {
+            "reason_id": 1,
+            "data": {
+                "item_repossesed": "yes",
+                "date_repossession": "2021-12-13",
+                "no_of_items_taken": "20"
+            },
+            "creator_id": 640,
+            "feedback": "he won't pay oooo",
+            "follow_up_date": "2021-12-13",
+            "general_feedback_able_id": 2001,
+            "general_feedback_able_type": "App\\NewOrder",
+            "updated_at": "2021-12-23 11:54:10",
+            "created_at": "2021-12-23 11:54:10",
+            "id": 1
+        }
+    ],
+    "message": "Order feedback created"
+},
     "message": "Collection list has been successfully generated"
 }
 ```
