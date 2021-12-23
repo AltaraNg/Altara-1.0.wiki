@@ -1603,6 +1603,159 @@
     "message": "Collection list has been successfully generated"
 }
 ```
+## Get All Collection Reasons 
+***
+* Endpoint: https://altara-test.herokuapp.com/api/general/reasons/recollection
+* Method: GET
+* Response
+```
+{
+    "status": "success",
+    "data": {
+    "status": "success",
+    "data": {
+        "data": [
+            {
+                "id": 1,
+                "reason": "Called Customer - line unreachable",
+                "reason_type": "recollection",
+                "status": 1,
+                "created_at": "2021-12-23 11:30:15",
+                "updated_at": "2021-12-23 11:30:15"
+            },
+            {
+                "id": 2,
+                "reason": "Called Customer - not picking calls/avoiding calls",
+                "reason_type": "recollection",
+                "status": 1,
+                "created_at": "2021-12-23 11:30:15",
+                "updated_at": "2021-12-23 11:30:15"
+            },
+            {
+                "id": 3,
+                "reason": "Called Customer - reachable",
+                "reason_type": "recollection",
+                "status": 1,
+                "created_at": "2021-12-23 11:30:15",
+                "updated_at": "2021-12-23 11:30:15"
+            },
+            {
+                "id": 4,
+                "reason": "Visited Customer - found",
+                "reason_type": "recollection",
+                "status": 1,
+                "created_at": "2021-12-23 11:30:15",
+                "updated_at": "2021-12-23 11:30:15"
+            },
+            {
+                "id": 5,
+                "reason": "Visited Customer - wrong/false location",
+                "reason_type": "recollection",
+                "status": 1,
+                "created_at": "2021-12-23 11:30:15",
+                "updated_at": "2021-12-23 11:30:15"
+            },
+            {
+                "id": 6,
+                "reason": "Visited Customer - relocated",
+                "reason_type": "recollection",
+                "status": 1,
+                "created_at": "2021-12-23 11:30:15",
+                "updated_at": "2021-12-23 11:30:15"
+            },
+            {
+                "id": 7,
+                "reason": "Visited Customer - absconded",
+                "reason_type": "recollection",
+                "status": 1,
+                "created_at": "2021-12-23 11:30:15",
+                "updated_at": "2021-12-23 11:30:15"
+            },
+            {
+                "id": 8,
+                "reason": "Called Guarantor - line unreachable",
+                "reason_type": "recollection",
+                "status": 1,
+                "created_at": "2021-12-23 11:30:15",
+                "updated_at": "2021-12-23 11:30:15"
+            },
+            {
+                "id": 9,
+                "reason": "Called Guarantor - reachable",
+                "reason_type": "recollection",
+                "status": 1,
+                "created_at": "2021-12-23 11:30:15",
+                "updated_at": "2021-12-23 11:30:15"
+            },
+            {
+                "id": 10,
+                "reason": "Called Guarantor -  denying customer/ avoiding calls/not picking",
+                "reason_type": "recollection",
+                "status": 1,
+                "created_at": "2021-12-23 11:30:15",
+                "updated_at": "2021-12-23 11:30:15"
+            },
+            {
+                "id": 11,
+                "reason": "Customer Restarted Payment",
+                "reason_type": "recollection",
+                "status": 1,
+                "created_at": "2021-12-23 11:30:15",
+                "updated_at": "2021-12-23 11:30:15"
+            },
+            {
+                "id": 12,
+                "reason": "Completed Payment",
+                "reason_type": "recollection",
+                "status": 1,
+                "created_at": "2021-12-23 11:30:15",
+                "updated_at": "2021-12-23 11:30:15"
+            },
+            {
+                "id": 13,
+                "reason": "Product Repossessed",
+                "reason_type": "recollection",
+                "status": 1,
+                "created_at": "2021-12-23 11:30:15",
+                "updated_at": "2021-12-23 11:30:15"
+            },
+            {
+                "id": 14,
+                "reason": "Customers Product Taken",
+                "reason_type": "recollection",
+                "status": 1,
+                "created_at": "2021-12-23 11:30:15",
+                "updated_at": "2021-12-23 11:30:15"
+            },
+            {
+                "id": 15,
+                "reason": "Customer Promised to pay end of month",
+                "reason_type": "recollection",
+                "status": 1,
+                "created_at": "2021-12-23 11:30:15",
+                "updated_at": "2021-12-23 11:30:15"
+            },
+            {
+                "id": 16,
+                "reason": "Guarantor promised to make payment",
+                "reason_type": "recollection",
+                "status": 1,
+                "created_at": "2021-12-23 11:30:15",
+                "updated_at": "2021-12-23 11:30:15"
+            },
+            {
+                "id": 17,
+                "reason": "Customer is Deceased",
+                "reason_type": "recollection",
+                "status": 1,
+                "created_at": "2021-12-23 11:30:15",
+                "updated_at": "2021-12-23 11:30:15"
+            }
+        ]
+    },
+    "message": "Reasons of type recollection fetched"
+}
+```
 ## Create Feedback 
 ***
 * Endpoint: https://altara-test.herokuapp.com/api/recollection/feedback
@@ -1644,6 +1797,5 @@
     ],
     "message": "Order feedback created"
 },
-    "message": "Collection list has been successfully generated"
-}
+  
 ```
