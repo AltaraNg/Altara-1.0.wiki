@@ -1799,3 +1799,17 @@
 },
   
 ```
+
+## Create Feedback 
+***
+* Endpoint: https://altara-test.herokuapp.com/api/recollection/export/list
+* Method: GET
+* Query:
+{recollection: 'credit_bureau||reminder||internal_repossession||external_repossession||all', 'sector': 'informal|formal', 'businessType': 1, salesCategory: 1}
+* Response:
+```
+"ORDER ID","Phone","Email","Full Name","Showroom","Date Purchased","Amount Owed","Amount Paid"
+"AT60DC2B8E5D","xxxxx","Not Available","Muisbau asamu","Owode","2021-06-30","800","50000"
+"AT60DF00EEA4","xxxxx","olalere@gmail.com","Olalere mathew","Dugbe","2021-07-02","10800","70400"
+"AT6110F5BFAA","xxxx","Not Available","Abdulazeez Adeyemi","Yoruba","2021-02-18","12800","34200"
+```
