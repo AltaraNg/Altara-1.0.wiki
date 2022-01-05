@@ -1800,7 +1800,7 @@
   
 ```
 
-## Create Feedback 
+## Export Collection List 
 ***
 * Endpoint: https://altara-test.herokuapp.com/api/recollection/export/list
 * Method: GET
